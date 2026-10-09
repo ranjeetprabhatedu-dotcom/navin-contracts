@@ -3,6 +3,8 @@ import os
 import json
 import re
 
+import utils.transport
+import utils.session
 def sanitize_snapshot(data):
     if isinstance(data, dict):
         # Sanitize known non-deterministic fields
